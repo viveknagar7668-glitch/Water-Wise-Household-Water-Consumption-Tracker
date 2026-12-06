@@ -1,0 +1,4 @@
+water_wise.db
+__pycache__/
+*.pyc
+.env
