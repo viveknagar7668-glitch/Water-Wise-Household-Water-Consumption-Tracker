@@ -12,7 +12,7 @@ def create_database():
     cursor.execute("""
         CREATE TABLE IF NOT EXISTS water_records (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
-            name TEXT,
+            name TEXT, 
             drinking REAL,
             cooking REAL,
             bathing REAL,
@@ -197,7 +197,7 @@ create_database()
 
 # MAIN WINDOW
 root = tk.Tk()
-root.title("Water Wise - Household Water Tracker")
+root.title("Water Wise - Household Water Consumption Tracker")
 root.geometry("500x690")
 root.resizable(False, False)
 root.configure(bg="#F0F4F8")
@@ -209,7 +209,7 @@ header.pack(fill="x")
 
 tk.Label(
     header,
-    text="WATER WISE TRACKER",
+    text="WATER WISE HOUSEHOLD",
     font=("Arial", 16, "bold"),
     fg="white",
     bg="#1976D2"
@@ -217,7 +217,7 @@ tk.Label(
 
 tk.Label(
     header,
-    text="Household Water Consumption",
+    text=" Water Consumption Tracker ",
     font=("Arial", 10),
     fg="#E3F2FD",
     bg="#1976D2"
